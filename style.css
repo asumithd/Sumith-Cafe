@@ -1,0 +1,176 @@
+:root {
+  --bg-main: #faf6f1;
+  --white: #ffffff;
+  --primary: #4a2c2a;      /* Coffee brown */
+  --accent: #c89b6d;       /* Warm latte */
+  --text-dark: #2d2d2d;
+  --text-muted: #6b6b6b;
+  --border-light: #e6ded6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.nav-btn {
+  background: var(--primary);
+  color: var(--white);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #efe2d2, #f7efe6);
+  padding: 90px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.6rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--text-muted);
+}
+
+.hero-buttons {
+  margin-top: 25px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  margin: 5px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.secondary {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+/* Sections */
+.section {
+  padding: 80px 0;
+}
+
+.light-bg {
+  background: var(--white);
+}
+
+/* Cards */
+.card-grid {
+  display: flex;
+  gap: 22px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--white);
+  padding: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+  flex: 1;
+  min-width: 260px;
+}
+
+.testimonial span {
+  display: block;
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* CTA */
+.cta {
+  background: var(--primary);
+  color: var(--white);
+  text-align: center;
+  padding: 80px 0;
+}
+
+.cta h3 {
+  color: var(--white);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-flex {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 12px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+}
